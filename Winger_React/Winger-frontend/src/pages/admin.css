@@ -1,0 +1,12 @@
+.admin-products {
+  display: flex;
+  flex-wrap: wrap;   /* move to next line automatically */
+  gap: 15px;
+}
+
+.admin-card {
+  border: 1px solid #ccc;
+  padding: 10px;
+  width: 150px;   /* control size */
+  text-align: center;
+}

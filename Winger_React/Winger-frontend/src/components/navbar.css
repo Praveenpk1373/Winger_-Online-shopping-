@@ -1,0 +1,71 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.nav {
+  display: flex;
+  justify-content: space-between;
+  background: rgb(2, 160, 23);
+  color: white;
+  padding: 15px;
+}
+
+.nav a {
+  color: white;
+  margin-left: 20px;
+  text-decoration: none;
+}
+
+.nav a:hover {
+  color: yellow;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  background: black;
+  color: white;
+  padding: 15px;
+}
+
+.nav a {
+  color: white;
+  margin-left: 20px;
+  text-decoration: none;
+}
+
+/* 🔥 Dropdown */
+.dropdown {
+  display: inline-block;
+  position: relative;
+  margin-left: 20px;
+}
+
+.dropdown button {
+  background: black;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.dropdown-menu {
+  position: absolute;
+  top: 30px;
+  right: 0;
+  background: white;
+  color: black;
+  padding: 10px;
+  border: 1px solid #ccc;
+}
+
+.dropdown-menu a,
+.dropdown-menu button {
+  display: block;
+  margin: 5px 0;
+  text-decoration: none;
+  color: black;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
